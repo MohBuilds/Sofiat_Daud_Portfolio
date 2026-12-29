@@ -1,10 +1,12 @@
-# Sofiat Daud · Portfolio
+# Sofiat Daud
 
-The portfolio website of **Sofiat Daud**, public health researcher (qualitative research, health inequalities, community engagement; MPH student at Keele University).
+**Public health research portfolio** · Health inequalities, qualitative research and community engagement.
 
-Live site: **[www.sofiatdaud.online](https://www.sofiatdaud.online)**
+[**Visit the portfolio ↗**](https://www.sofiatdaud.online/) · [Field notes design](DESIGN.md) · [Accessibility review](docs/accessibility.md) · [Local setup](#getting-started)
 
-The design idea is a field notebook dyed in adire indigo: her fieldwork is set out as evidence, and the figures she reports in her CV are highlighted the way a transcript is coded in thematic analysis. See [DESIGN.md](DESIGN.md).
+![Sofiat Daud’s indigo field notebook portfolio](preview.jpg)
+
+The visual reference is an adire-dyed field notebook. Follow the fieldwork into the writing section and compare the highlighted figures with the CV. The [design decisions](docs/decisions.md) explain the approach, and the [asset register](docs/assets.md) traces the source of the photographs and documents.
 
 ## Stack
 
@@ -91,3 +93,7 @@ Pushing to `main` deploys to Vercel. Setup, the domain and DNS records, the one 
 ## Licence and usage
 
 The code is the property of the site owner. The photographs, CVs, dissertation summary and written content are © Sofiat Daud and are not licensed for reuse. Fonts are open source under the SIL Open Font License (Manrope: `src/fonts/OFL.txt`; Bricolage Grotesque via Google Fonts).
+
+---
+
+[**Explore MohBuilds**](https://github.com/MohBuilds) · [Muhammad Yekini](https://myekini.vercel.app/)
